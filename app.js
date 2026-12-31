@@ -9,8 +9,9 @@
   if (!DATA) return;
 
   /* State */
+  const activePricelist = DATA.pricelist.filter((c) => c.active !== false);
   let activePortfolioFilter = "all";
-  let activePriceCategory = DATA.pricelist[0].id;
+  let activePriceCategory = activePricelist[0].id;
   let visiblePortfolioItems = [];
   let lightboxIndex = 0;
 
@@ -226,7 +227,7 @@
      -------------------------------------------------------------------------- */
   function renderPriceTabs() {
     priceTabsEl.innerHTML = "";
-    DATA.pricelist.forEach((cat) => {
+    activePricelist.forEach((cat) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "tab-btn" + (cat.id === activePriceCategory ? " is-active" : "");
@@ -245,7 +246,7 @@
   }
 
   function renderPriceContent() {
-    const category = DATA.pricelist.find((c) => c.id === activePriceCategory);
+    const category = activePricelist.find((c) => c.id === activePriceCategory);
     if (!category) return;
 
     const colsClass = category.packages.length === 2 ? "cols-2" : "cols-3";
@@ -342,13 +343,13 @@
      6. Quick Booking Form -> WhatsApp Redirect
      -------------------------------------------------------------------------- */
   function populateCategoryOptions() {
-    bfKategori.innerHTML = DATA.pricelist
+    bfKategori.innerHTML = activePricelist
       .map((cat) => `<option value="${cat.id}">${cat.id}</option>`)
       .join("");
   }
 
   function populatePackageOptions(categoryId, preferredPackage) {
-    const category = DATA.pricelist.find((c) => c.id === categoryId) || DATA.pricelist[0];
+    const category = activePricelist.find((c) => c.id === categoryId) || activePricelist[0];
     bfPaket.innerHTML = category.packages
       .map((pkg) => `<option value="${pkg.name}">${pkg.name} — ${pkg.price}</option>`)
       .join("");
@@ -476,7 +477,7 @@
   renderPriceContent();
   renderBookingFlow();
   populateCategoryOptions();
-  populatePackageOptions(DATA.pricelist[0].id);
+  populatePackageOptions(activePricelist[0].id);
   renderFAQ();
   initReveal();
 })();
