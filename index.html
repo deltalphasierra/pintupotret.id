@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PintuPotret.id — Jasa Foto &amp; Video Lawang, Malang &amp; Pasuruan</title>
+  <meta name="description" content="PintuPotret.id adalah layanan dokumentasi fotografi &amp; videografi untuk Wedding, Engagement, Pre-Wedding, Wisuda, dan Event di Lawang, Malang &amp; Pasuruan. Bagian dari RP Digital Works." />
+  <meta name="theme-color" content="#0A0A0A" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Lompat ke konten utama</a>
+
+  <!-- 1. NAVBAR (STICKY) -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand-link" aria-label="PintuPotret.id Beranda">
+        <img
+          src="./pintupotret-assets/06-logo/logo-white.png"
+          alt="PintuPotret.id"
+          class="brand-logo"
+          width="331"
+          height="262"
+        />
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi utama">
+        <a href="#portofolio" class="nav-link">PORTOFOLIO</a>
+        <a href="#harga" class="nav-link">HARGA</a>
+        <a href="#booking" class="nav-link">BOOKING</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#booking" class="btn btn-accent btn-sm">BOOKING ↗</a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="navMobile"
+      >
+        MENU +
+      </button>
+    </div>
+
+    <div class="nav-mobile" id="navMobile">
+      <div class="container nav-mobile-inner">
+        <a href="#portofolio" class="nav-link">PORTOFOLIO</a>
+        <a href="#harga" class="nav-link">HARGA</a>
+        <a href="#booking" class="nav-link">BOOKING</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#booking" class="btn btn-accent btn-block">BOOKING SEKARANG ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 2. HERO SECTION -->
+    <section class="hero" aria-label="Pembuka PintuPotret.id">
+      <div class="hero-media">
+        <img
+          src="./pintupotret-assets/00-hero/hero-03.webp"
+          alt="Potret wisuda dengan pencahayaan studio dramatis oleh PintuPotret.id"
+          width="1600"
+          height="900"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-kicker">
+          <span class="hero-kicker-dot" aria-hidden="true"></span>
+          <span>LAWANG · MALANG · PASURUAN — RP DIGITAL WORKS</span>
+        </div>
+
+        <h1 class="hero-title">ONE LENS, ENDLESS STORIES.</h1>
+
+        <p class="hero-submono">
+          Capturing real moments with crisp visuals that outlast the event and stay timeless.
+        </p>
+
+        <p class="hero-desc">
+          Kamu fokus aja nikmatin acaranya. Urusan ngerekam setiap detail penting, dari senyum paling jujur sampai suasana paling pecah, biar PintuPotret.id yang beresin.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#portofolio" class="btn">LIHAT KARYA</a>
+          <a href="#booking" class="btn btn-accent">BOOKING SEKARANG ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-meta-bar">
+        <div class="container hero-meta-grid">
+          <div class="hero-meta-cell">
+            <span>LAYANAN</span>
+            <strong>FOTO &amp; VIDEO</strong>
+          </div>
+          <div class="hero-meta-cell">
+            <span>AREA UTAMA</span>
+            <strong>LAWANG · MALANG · PASURUAN</strong>
+          </div>
+          <div class="hero-meta-cell">
+            <span>PENGIRIMAN</span>
+            <strong>GOOGLE DRIVE &amp; CETAK</strong>
+          </div>
+          <div class="hero-meta-cell">
+            <span>WHATSAPP</span>
+            <strong>0851 5930 3661</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PORTFOLIO SHOWCASE -->
+    <section class="section" id="portofolio">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">
+              <span class="idx">01</span>
+              <span>ARSIP KARYA</span>
+            </span>
+            <h2 class="section-title">PORTOFOLIO</h2>
+          </div>
+          <p class="section-desc">
+            Pilihan dokumentasi asli dari acara klien di Lawang, Malang, dan Pasuruan. Klik foto mana saja untuk melihat tampilan penuh.
+          </p>
+        </div>
+
+        <div class="filter-tabs" id="portfolioTabs" role="tablist" aria-label="Filter kategori portofolio"></div>
+
+        <div class="portfolio-grid" id="portfolioGrid"></div>
+
+        <!-- Video section (ditampilkan otomatis hanya jika notes.txt / data.js memiliki video) -->
+        <div class="video-block" id="videoBlock" hidden>
+          <span class="section-eyebrow">
+            <span class="idx">01B</span>
+            <span>DOKUMENTASI VIDEO</span>
+          </span>
+          <div class="video-grid" id="videoGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDITORIAL DIVIDER 1 (00-hero/hero-02.webp) -->
+    <div class="editorial-divider reveal" aria-hidden="true">
+      <div class="editorial-divider-frame editorial-divider-frame--top">
+        <img
+          src="./pintupotret-assets/00-hero/hero-02.webp"
+          alt="Momen candid tawa pasangan"
+          width="1600"
+          height="1066"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <div class="container editorial-divider-caption">
+        <span><span class="accent">PP-FRAME // 01</span> — MOMEN JUJUR TANPA DIATUR</span>
+        <span>PINTUPOTRET.ID · JAWA TIMUR</span>
+      </div>
+    </div>
+
+    <!-- 4. PRICELIST SECTION -->
+    <section class="section" id="harga">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">
+              <span class="idx">02</span>
+              <span>DAFTAR HARGA</span>
+            </span>
+            <h2 class="section-title">PAKET &amp; HARGA</h2>
+          </div>
+          <p class="section-desc">
+            Transparan dalam Rupiah penuh. Pilih kategori acaramu untuk melihat rincian paket dan langsung kunci jadwal lewat WhatsApp.
+          </p>
+        </div>
+
+        <div class="price-tabs" id="priceTabs" role="tablist" aria-label="Kategori daftar harga"></div>
+
+        <div id="priceContent"></div>
+
+        <div class="price-disclaimer">
+          <strong>Catatan Area &amp; Fleksibilitas:</strong> Semua harga masih bisa dinegosiasikan sesuai kebutuhan acara, lokasi, dan jam liputan. Untuk sesi di luar area utama (Lawang, Malang, Pasuruan), biaya transport, BBM, tiket masuk lokasi, dan akomodasi (jika diperlukan) belum termasuk.
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. BOOKING FLOW -->
+    <section class="section" id="alur">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">
+              <span class="idx">03</span>
+              <span>CARA KERJA</span>
+            </span>
+            <h2 class="section-title">ALUR BOOKING</h2>
+          </div>
+          <p class="section-desc">
+            Empat langkah ringkas dari kirim brief pertama sampai semua foto dan video rapi di tanganmu.
+          </p>
+        </div>
+
+        <div class="flow-track" id="flowTrack"></div>
+        <p class="flow-hint">GESER KE SAMPING UNTUK MELIHAT SEMUA LANGKAH →</p>
+      </div>
+    </section>
+
+    <!-- EDITORIAL DIVIDER 2 (00-hero/hero-01.webp) -->
+    <div class="editorial-divider reveal" aria-hidden="true">
+      <div class="editorial-divider-frame editorial-divider-frame--portrait">
+        <img
+          src="./pintupotret-assets/00-hero/hero-01.webp"
+          alt="Potret wisuda editorial oleh PintuPotret.id"
+          width="1600"
+          height="1066"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <div class="container editorial-divider-caption">
+        <span><span class="accent">PP-FRAME // 02</span> — VISUAL RAPI &amp; TAHAN LAMA</span>
+        <span>FOTO · VIDEO · DOKUMENTASI</span>
+      </div>
+    </div>
+
+    <!-- 6. QUICK BOOKING FORM -> WHATSAPP -->
+    <section class="section" id="booking">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">
+              <span class="idx">04</span>
+              <span>FORM PEMESANAN</span>
+            </span>
+            <h2 class="section-title">BOOKING CEPAT</h2>
+          </div>
+          <p class="section-desc">
+            Isi detail singkat di bawah, lalu lanjut langsung ke WhatsApp dengan pesan yang sudah otomatis terformat rapi.
+          </p>
+        </div>
+
+        <div class="booking-layout">
+          <aside class="booking-aside reveal">
+            <h3>SIAP AMANKAN TANGGAL?</h3>
+            <p>
+              Jadwal akhir pekan dan musim wisuda biasanya cepat penuh. Kirim brief acaramu terlebih dahulu untuk cek ketersediaan slot tanpa biaya.
+            </p>
+            <div class="booking-info-list">
+              <div class="booking-info-row">
+                <span>AREA UTAMA</span>
+                <strong>Lawang, Malang &amp; Pasuruan</strong>
+              </div>
+              <div class="booking-info-row">
+                <span>WHATSAPP</span>
+                <strong>0851 5930 3661</strong>
+              </div>
+              <div class="booking-info-row">
+                <span>PENGIRIMAN</span>
+                <strong>Google Drive (+ cetak sesuai paket)</strong>
+              </div>
+              <div class="booking-info-row">
+                <span>CUSTOM PAKET</span>
+                <strong>Tersedia (diskusi via chat)</strong>
+              </div>
+            </div>
+          </aside>
+
+          <form class="booking-form reveal" id="bookingForm">
+            <div class="form-grid">
+              <div class="form-field full">
+                <label for="bfNama">Nama Lengkap <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="bfNama"
+                  name="nama"
+                  class="form-control"
+                  placeholder="Contoh: Nadia Putri"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="bfKategori">Kategori</label>
+                <select id="bfKategori" name="kategori" class="form-control"></select>
+              </div>
+
+              <div class="form-field">
+                <label for="bfPaket">Paket</label>
+                <select id="bfPaket" name="paket" class="form-control"></select>
+              </div>
+
+              <div class="form-field">
+                <label for="bfTanggal">Tanggal Acara</label>
+                <input type="date" id="bfTanggal" name="tanggal" class="form-control" />
+              </div>
+
+              <div class="form-field">
+                <label for="bfLokasi">Lokasi</label>
+                <input
+                  type="text"
+                  id="bfLokasi"
+                  name="lokasi"
+                  class="form-control"
+                  placeholder="Lawang, Malang, Pasuruan"
+                />
+              </div>
+
+              <div class="form-field full">
+                <label for="bfCatatan">Catatan</label>
+                <textarea
+                  id="bfCatatan"
+                  name="catatan"
+                  class="form-control"
+                  placeholder="Contoh: request jam liputan, gabung foto &amp; video, atau diskusi harga..."
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-accent btn-block">
+                CHAT WHATSAPP ↗
+              </button>
+              <p class="form-helper">
+                Tombol ini akan membuka WhatsApp ke nomor 0851 5930 3661 dengan ringkasan brief acaramu.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ SECTION -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">
+              <span class="idx">05</span>
+              <span>PERTANYAAN UMUM</span>
+            </span>
+            <h2 class="section-title">FAQ</h2>
+          </div>
+          <p class="section-desc">
+            Beberapa hal yang paling sering ditanyakan seputar booking, area layanan, revisi, dan pengiriman file.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faqList"></div>
+
+        <div class="direct-chat-bar reveal">
+          <div>
+            <h3>MASIH ADA PERTANYAAN?</h3>
+            <p>Kalau mau langsung ngobrol santai soal tanggal, konsep, atau custom paket, langsung hubungi kami di WhatsApp.</p>
+          </div>
+          <a
+            href="https://wa.me/6285159303661"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+          >
+            CHAT LANGSUNG ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img
+            src="./pintupotret-assets/06-logo/logo-white.png"
+            alt="PintuPotret.id"
+            class="footer-logo"
+            width="331"
+            height="262"
+            loading="lazy"
+          />
+          <p class="footer-tagline">
+            Layanan dokumentasi fotografi &amp; videografi berbasis di Lawang, Malang &amp; Pasuruan, Jawa Timur.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">KONTAK &amp; MEDIA SOSIAL</h3>
+          <ul class="footer-links">
+            <li>
+              <a href="https://wa.me/6285159303661" target="_blank" rel="noopener noreferrer">
+                <span class="label">WhatsApp</span>
+                <span>0851 5930 3661 ↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com/pintupotret.id" target="_blank" rel="noopener noreferrer">
+                <span class="label">Instagram</span>
+                <span>@pintupotret.id ↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://tiktok.com/@pintupotret.id" target="_blank" rel="noopener noreferrer">
+                <span class="label">TikTok</span>
+                <span>@pintupotret.id ↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">NAVIGASI</h3>
+          <ul class="footer-links">
+            <li><a href="#portofolio">PORTOFOLIO</a></li>
+            <li><a href="#harga">PAKET &amp; HARGA</a></li>
+            <li><a href="#booking">BOOKING CEPAT</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 PINTUPOTRET.ID - BAGIAN DARI RP DIGITAL WORKS.</span>
+        <span>LAWANG · MALANG · PASURUAN</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX PREVIEW -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+    <div class="lightbox-top">
+      <div class="lightbox-info">
+        <span class="lightbox-code" id="lbCode">PP-00</span>
+        <span id="lbTitle">JUDUL FOTO</span>
+      </div>
+      <button type="button" class="btn btn-sm" id="lbClose">TUTUP [ESC]</button>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lbImage" src="" alt="" />
+    </div>
+    <div class="lightbox-bottom">
+      <button type="button" class="btn btn-sm" id="lbPrev">← SEBELUMNYA</button>
+      <span class="lightbox-counter" id="lbCounter">1 / 1</span>
+      <button type="button" class="btn btn-sm" id="lbNext">BERIKUTNYA →</button>
+    </div>
+  </div>
+
+  <script src="./data.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
